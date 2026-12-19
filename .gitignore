@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Raw dataset (download from Kaggle; see README.md)
+ML-02-Clustering/ECG-Dataset/*.csv
+ML-02-Clustering/ECG-Dataset/*.zip

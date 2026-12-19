@@ -1,0 +1,5 @@
+numpy         # คำนวณตัวเลขและเมทริกซ์
+pandas        # เปิดอ่านและจัดการตาราง .csv
+scipy         # ฟังก์ชันสถิติและคณิตศาสตร์
+scikit-learn  # K-Means, StandardScaler, PCA และสูตรวัดคะแนนทั้งหมด
+matplotlib    # วาดกราฟและบันทึกเป็นไฟล์รูป .png
